@@ -1,1 +1,2 @@
-first file.txt
+first line file.txt
+second line in file.txt
